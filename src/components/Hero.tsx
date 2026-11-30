@@ -8,19 +8,19 @@ type HeroProps = {
   onChangeLanguage: (language: Language) => void;
 };
 
+const roleOptions = [
+  'Frontend Developer',
+  'Software Engineer',
+  'React Developer',
+  'Junior Software Developer',
+];
+
 const Hero = ({ language, onChangeLanguage }: HeroProps) => {
   const [currentText, setCurrentText] = useState('');
   const [currentIndex, setCurrentIndex] = useState(0);
   const [charIndex, setCharIndex] = useState(0);
   const [isDeleting, setIsDeleting] = useState(false);
   const [isVisible, setIsVisible] = useState(false);
-
-  const roleOptions = [
-    'Frontend Developer',
-    'Software Engineer',
-    'React & TypeScript Specialist',
-    'Full Stack Developer',
-  ];
 
   const content = portfolioContent[language];
 
@@ -147,7 +147,7 @@ const Hero = ({ language, onChangeLanguage }: HeroProps) => {
                 <div className="grid gap-4 sm:grid-cols-2">
                   <div className="rounded-2xl border border-border bg-background p-4">
                     <p className="text-xs uppercase tracking-[0.2em] text-muted-foreground">{language === 'en' ? 'Experience' : 'Experiencia'}</p>
-                    <p className="mt-2 text-2xl font-semibold text-foreground">2+ yrs</p>
+                    <p className="mt-2 text-2xl font-semibold text-foreground">{language === 'en' ? 'Hands-on' : 'Práctica'}</p>
                   </div>
                   <div className="rounded-2xl border border-border bg-background p-4">
                     <p className="text-xs uppercase tracking-[0.2em] text-muted-foreground">{language === 'en' ? 'Stack' : 'Stack'}</p>

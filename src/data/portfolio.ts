@@ -64,7 +64,7 @@ export const portfolioContent = {
         'I enjoy transforming requirements into functional and maintainable software while continuously improving my knowledge of backend development, software architecture, cloud computing, and mobile development.',
         'I am currently pursuing a Baccalaureate in Software Engineering and strengthening my skills through hands-on projects, technical courses, and continuous learning.',
       ],
-      badges: ['Computer Science student', 'React specialist', 'Full-stack developer'],
+      badges: ['Computer Engineering student', 'Frontend Developer', 'React Developer'],
     },
     services: [
       {
@@ -260,7 +260,7 @@ export const portfolioContent = {
         'Me gusta transformar requisitos en software funcional y mantenible mientras mejoro continuamente mi conocimiento en desarrollo backend, arquitectura de software, computación en la nube y desarrollo móvil.',
         'Actualmente estoy cursando una Bachillerato  en ingeniería de software y fortaleciendo mis habilidades mediante proyectos prácticos, cursos técnicos y aprendizaje continuo.',
       ],
-      badges: ['Estudiante de computación', 'Especialista en React', 'Desarrollador full-stack'],
+      badges: ['Estudiante de Ingeniería en Computación', 'Desarrollador Frontend', 'Desarrollador React'],
     },
     services: [
       {
